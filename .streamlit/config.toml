@@ -1,0 +1,7 @@
+[theme]
+# MaKami College brand palette — navy + teal
+primaryColor = "#00A5B5"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EAF6F7"
+textColor = "#0B2B4B"
+font = "sans serif"
