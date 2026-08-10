@@ -41,7 +41,7 @@ st.markdown(f"""
     </div>
 """, unsafe_allow_html=True)
 
-groq_key = st.text_input("Groq API Key", type="password")
+groq_key = st.secrets.get("GROQ_API_KEY") or st.text_input("Groq API Key", type="password")
 if not groq_key:
     st.info("Get a free key at console.groq.com — no credit card needed.")
     st.stop()
