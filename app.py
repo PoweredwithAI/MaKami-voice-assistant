@@ -117,4 +117,5 @@ if user_text:
 
     with tempfile.NamedTemporaryFile(delete=False, suffix=".mp3") as f:
         asyncio.run(speak(reply, f.name))
-        st.audio(f.name, format="audio/mp3", autoplay=True)
+        st.audio(f.name, format="audio/mpeg", autoplay=False)
+        st.caption("🔊 Tap play to hear the response.")
